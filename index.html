@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghazlan | غزلان - سوق المشاعر</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header class="app-header">
+        <div class="header-top">
+            <span class="shipping-msg"><i class="fas fa-truck-fast"></i> شحن مجاني للمشاعر الصادقة (فترة محدودة)</span>
+            <div class="user-actions">
+                <span>تطبيق غزلان</span>
+                <span>المساعدة</span>
+            </div>
+        </div>
+        
+        <div class="header-main">
+            <div class="logo-area">
+                <img src="ghazlan_logo.png" alt="Ghazlan" class="logo">
+            </div>
+            
+            <div class="search-bar-container">
+                <input type="text" placeholder="ابحث عن شعور، اعتراف، أو رسالة ضائعة..." class="search-input">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+
+            <div class="header-icons">
+                <div class="icon-item">
+                    <i class="far fa-heart"></i>
+                    <span>المفضلة</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                    <span>السلة</span>
+                </div>
+                <div class="icon-item">
+                    <i class="far fa-user"></i>
+                    <span>حسابي</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="categories-nav">
+            <a href="#" class="active">الكل</a>
+            <a href="#">حب من طرف واحد</a>
+            <a href="#">اعترافات ليلية</a>
+            <a href="#">رسائل لم تصل</a>
+            <a href="#">نصائح عاطفية</a>
+            <a href="#">شعر غزل</a>
+            <a href="#">خواطر حزينة</a>
+        </nav>
+    </header>
+
+    <div class="main-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>الأقسام الرائجة</h3>
+            <ul>
+                <li><i class="fas fa-fire text-red"></i> الأكثر مبيعاً</li>
+                <li><i class="fas fa-bolt text-yellow"></i> عروض خاطفة</li>
+                <li><i class="fas fa-clock"></i> فرصة أخيرة للاعتراف</li>
+                <li><i class="fas fa-gem"></i> رسائل فاخرة</li>
+            </ul>
+            
+            <div class="sidebar-promo">
+                <h4>خصم 90%</h4>
+                <p>على كبريائك</p>
+                <div class="timer" id="sidebar-timer">00:15:00</div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content-area">
+            <!-- Hero Banner -->
+            <section class="hero-banner">
+                <img src="flash_sale_banner.png" alt="Flash Sale" class="banner-img">
+                <div class="banner-overlay">
+                    <h1>تخفيضات الحب الكبير</h1>
+                    <p>أسعار تبدأ من 0.01 دقة قلب</p>
+                </div>
+            </section>
+
+            <!-- Urgency Bar -->
+            <div class="urgency-strip">
+                <span><i class="fas fa-stopwatch"></i> ينتهي العرض قريباً!</span>
+                <div class="progress-bar"><div class="fill" style="width: 85%"></div></div>
+                <span>تم بيع 85%</span>
+            </div>
+
+            <!-- Product Grid -->
+            <section class="product-grid" id="productGrid">
+                <!-- Products will be injected via JS -->
+            </section>
+        </main>
+    </div>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img id="modalImg" src="" alt="">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modalTitle"></h2>
+                    <div class="price-box">
+                        <span class="curr-price" id="modalPrice"></span>
+                        <span class="old-price" id="modalOldPrice"></span>
+                    </div>
+                    <div class="stock-alert">🔥 تبقى 2 فقط بسعر العرض!</div>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    <div class="confession-text" id="modalConfession"></div>
+                    <button class="add-to-cart-btn pulsing">إضافة للسلة (مجاناً)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <img src="https://via.placeholder.com/30" alt="avatar" class="toast-avatar">
+        <div class="toast-content">
+            <span class="toast-name">شخص ما</span>
+            <span class="toast-action">اشترى للتو "رسالة لم تقرأ"</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
